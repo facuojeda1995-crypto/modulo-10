@@ -1,0 +1,19 @@
+# Entornos virtuales y variables sensibles
+.env
+venv/
+env/
+.venv/
+
+# Caché de Python y Jupyter
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+
+# Artefactos y logs locales
+*.log
+.DS_Store
+Thumbs.db
+
+# Opcional: descomenta la siguiente línea si no quieres subir el modelo entrenado a GitHub
+# *.joblib
